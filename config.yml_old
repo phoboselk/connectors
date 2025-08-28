@@ -1,0 +1,9 @@
+connectors:
+-
+  connector_id: "WURCwpgBl8ZbSyASAJnp"
+  service_type: "gitlab"
+  api_key: "bU1sQ3dwZ0JXako2WHJDWEFURnA6cnJ1ZGdJOVNBWUZnZVF0amJybjZzdw=="
+
+elasticsearch:
+  host: "https://6cd09fe4b5054e07ae5a9056614683f7.europe-west4.gcp.elastic-cloud.com:443"
+  api_key: "bU1sQ3dwZ0JXako2WHJDWEFURnA6cnJ1ZGdJOVNBWUZnZVF0amJybjZzdw=="
